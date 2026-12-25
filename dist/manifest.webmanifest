@@ -1,0 +1,16 @@
+{
+  "name": "KotoPath 言葉道 — Visual Japanese N5–N1",
+  "short_name": "KotoPath",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#C84B31",
+  "description": "Visual Japanese learning studio from zero to JLPT N1 with SM-2 spaced repetition and deep progress tracking.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
